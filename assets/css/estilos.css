@@ -1,0 +1,125 @@
+/* ============================================
+   El Faro - Estilos Personalizados
+   Complementarios al framework Bulma
+   ============================================ */
+
+/* Animación suave para cards al cargar */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Artículo destacado - efecto especial */
+#articulo-destacado .card {
+    border: 2px solid #ff3860;
+}
+
+#articulo-destacado .card:hover {
+    transform: scale(1.01);
+}
+
+/* Imagen del destacado con overlay */
+#articulo-destacado .card-image {
+    position: relative;
+    overflow: hidden;
+}
+
+#articulo-destacado .card-image img {
+    transition: transform 0.5s ease;
+}
+
+#articulo-destacado .card-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Reloj en navbar */
+#reloj {
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+}
+
+/* Notificación superior */
+#aviso-superior {
+    border-radius: 0;
+    animation: slideDown 0.5s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Footer mejorado */
+.footer a:hover {
+    color: #ffdd57 !important;
+    text-decoration: underline;
+}
+
+.footer ul li {
+    margin-bottom: 0.5rem;
+}
+
+/* Formularios */
+.input:focus, .textarea:focus, .select select:focus {
+    border-color: #ffdd57;
+    box-shadow: 0 0 0 0.125em rgba(255, 221, 87, 0.25);
+}
+
+/* Tags en cards */
+.card .tags {
+    margin-top: auto;
+}
+
+/* Responsive tweaks */
+@media screen and (max-width: 768px) {
+    .hero-body {
+        padding: 1.5rem 1rem;
+    }
+
+    .title.is-2 {
+        font-size: 1.75rem;
+    }
+
+    #articulo-destacado .title.is-4 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Botón de suscripción en navbar */
+.navbar-end .button.is-warning {
+    transition: all 0.3s ease;
+}
+
+.navbar-end .button.is-warning:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(255, 221, 87, 0.4);
+}
